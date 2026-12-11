@@ -72,6 +72,19 @@
       "period": "Fall 2026 – Present",
       "image": "assets/img/abul.jpg",
       "bio": "Abul is pursuing an MS in Artificial Intelligence at NJIT. He completed his B.Tech in Electronics and Instrumentation at SGSITS Indore, India. He enjoys working with large language models and is currently exploring agentic AI. Outside of research he likes swimming, cricket, watching movies, and travelling with friends."
+    },
+    {
+      "name": "Kittitat Siriraksophon",
+      "level": "PhD",
+      "period": "Starting in Spring 2027",
+      "image": "assets/img/kittitat.jpg",
+      "bio": "Kittitat joins the Imperfection Engineering Group in Spring 2027 as a PhD student. He received his B.Eng. and M.Eng. in Mechanical Engineering from King Mongkut's University of Technology Thonburi (KMUTT), Thailand, under the supervision of Assoc. Prof. Vitoon Uthaisangsuk. His master's research focused on crystal plasticity modeling of additively manufactured 316L stainless steel, combined with EBSD characterization. He then worked as a researcher at KMUTT on additive manufacturing, micromechanics of aluminum alloys, and finite element analysis for industry. At NJIT, he is interested in how dislocations and other defects govern the plasticity and fracture of metals and alloys. Outside the lab, Kittitat enjoys watching Formula 1 and trying delicious food from around the world.",
+      "links": [
+        {
+          "text": "Email",
+          "url": "mailto:ks2565@njit.edu"
+        }
+      ]
     }
   ],
   "undergraduate_students": [
